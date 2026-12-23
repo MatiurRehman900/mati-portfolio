@@ -172,7 +172,7 @@ export const jobs = [
     "text": "Led a team of 3 developers. Oversaw end-to-end production, hiring, onboarding and performance evaluations."
   },
   {
-    "when": "Mar 2023 – Dec 2025",
+    "when": "Mar 2023 – Jul 2025",
     "role": "Frontend Developer and Team Lead",
     "company": "Binary Brix Pvt Ltd",
     "text": "Led a team of 2 developers. Built React.js interfaces, integrated REST APIs and turned Figma designs into responsive layouts."
