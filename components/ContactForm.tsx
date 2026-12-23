@@ -32,10 +32,10 @@ export default function ContactForm() {
 
   return (
     <form className="contact" onSubmit={onSubmit}>
-      <label>Name<input name="name" required maxLength={80} autoComplete="name" /></label>
-      <label>Email<input name="email" type="email" required maxLength={120} autoComplete="email" /></label>
-      <label className="full">Subject<input name="subject" maxLength={120} /></label>
-      <label className="full">Message<textarea name="message" required minLength={10} maxLength={3000} /></label>
+      <label>Name<input name="name" required maxLength={80} autoComplete="name" placeholder="Your full name" /></label>
+      <label>Email<input name="email" type="email" required maxLength={120} autoComplete="email" placeholder="you@company.com" /></label>
+      <label className="full">Subject<input name="subject" maxLength={120} placeholder="e.g. Senior frontend role at your company" /></label>
+      <label className="full">Message<textarea name="message" required minLength={10} maxLength={3000} placeholder="Tell me about the role or project, the team and the timeline." /></label>
       {/* honeypot: hidden from people, bots tend to fill it */}
       <input className="trap" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <button className="btn main" type="submit" disabled={status.state === "sending"}>

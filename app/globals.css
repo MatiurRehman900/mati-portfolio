@@ -78,7 +78,7 @@ section{scroll-margin-top:84px;padding-top:56px}
 .contact{display:grid;gap:14px;grid-template-columns:1fr 1fr;max-width:640px;margin:8px auto 26px;text-align:left}
 .contact label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}.contact .full{grid-column:1/-1}
 .contact input,.contact textarea{font:inherit;font-weight:400;color:var(--ink);background:#0b0a15;border:1px solid var(--line);border-radius:10px;padding:12px 14px;width:100%}
-.contact input:focus,.contact textarea:focus{outline:2px solid var(--a);border-color:transparent}
+.contact input::placeholder,.contact textarea::placeholder{color:var(--mute);opacity:.7}.contact input:focus,.contact textarea:focus{outline:2px solid var(--a);border-color:transparent}
 .contact textarea{min-height:140px;resize:vertical}.contact button{justify-self:start;cursor:pointer;color:#08060f}.contact button:disabled{opacity:.6;cursor:wait}
 .contact .note{grid-column:1/-1;font-size:15px}.note.ok{color:#34d399}.note.err{color:#fda4af}.contact .trap{position:absolute;left:-9999px}
 .shot img{position:absolute;inset:0}#mimg img{width:100%;height:auto}
