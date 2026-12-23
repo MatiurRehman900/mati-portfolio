@@ -4,7 +4,7 @@ import Effects from "@/components/Effects";
 import Header from "@/components/Header";
 import Projects from "@/components/Projects";
 import RotatingWord from "@/components/RotatingWord";
-import { cv, education, email, jobs, leadership, linkedin, skills, stats, tech } from "@/lib/data";
+import { cv, education, email, github, jobs, leadership, linkedin, skills, stats, tech } from "@/lib/data";
 
 export default function Home() {
   return (
@@ -87,6 +87,7 @@ export default function Home() {
             <div className="btns">
               <a className="btn" href={`mailto:${email}`}>{email}</a>
               <a className="btn" href={linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a className="btn" href={github} target="_blank" rel="noopener noreferrer">GitHub</a>
               <a className="btn" href={cv} download>Download CV</a>
             </div>
           </div>

@@ -253,6 +253,8 @@ export const stats = [
 
 export const email = "mati.rehman054@gmail.com";
 export const linkedin = "https://www.linkedin.com/in/mati-ur-rehman-409736175";
+export const github = "https://github.com/MatiurRehman900";
+export const siteUrl = "https://matiurrehman.vercel.app";
 export const cv = "/mati-ur-rehman-cv.pdf";
 
 export const education = [
